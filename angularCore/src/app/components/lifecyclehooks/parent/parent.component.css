@@ -1,0 +1,12 @@
+.parent-btn {
+    position:absolute;
+    top: 155px;
+    left: 55%;
+}
+.parent-text {
+    position:absolute;
+    top: 155px;
+    left: 40%;
+    border:#000 3px solid;
+    z-index: 111;
+}

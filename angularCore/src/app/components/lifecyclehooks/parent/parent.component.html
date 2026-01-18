@@ -1,0 +1,6 @@
+<div class="container">
+    <input type="text" class="parent-text" #inputEl>
+    <app-child [message]="inputVal"></app-child>
+    <button class="parent-btn" (click)="onbuttonClick(inputEl)">SUBMIT</button>
+</div>
+

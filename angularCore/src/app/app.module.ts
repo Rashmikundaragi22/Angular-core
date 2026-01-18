@@ -3,10 +3,16 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { SidebarComponent } from './layoutes/sidebar/sidebar.component';
+import { ParentComponent } from './components/lifecyclehooks/parent/parent.component';
+import { ChildComponent } from './components/lifecyclehooks/child/child.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    SidebarComponent,
+    ParentComponent,
+    ChildComponent
   ],
   imports: [
     BrowserModule,
